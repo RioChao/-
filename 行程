@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台中旅遊行程 - 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4a90e2;
+            --secondary-color: #f5f7fa;
+            --accent-color: #ff6b6b;
+            --text-dark: #333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #6e8efb, #a7a1ff);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .stay-info {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--accent-color);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .day-title {
+            background: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            margin: 20px 0 15px;
+            font-weight: bold;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 20px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #cbd5e0;
+        }
+        .event {
+            position: relative;
+            margin-bottom: 20px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .event::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 20px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            border: 2px solid white;
+        }
+        .time {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            display: block;
+        }
+        .location {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 5px 0;
+        }
+        .btn-map {
+            display: inline-block;
+            background: #eef2f7;
+            color: #4a90e2;
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+        .btn-map:hover {
+            background: #4a90e2;
+            color: white;
+        }
+        .backup-list {
+            background: #e0e0e0;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>台中之旅 🚌</h1>
+    <p>2026 兩天一夜行程表</p>
+</header>
+
+<div class="container">
+    <div class="stay-info">
+        <strong>🏠 住宿資訊</strong><br>
+        雀客快捷 - 台中逢甲<br>
+        <a href="https://maps.app.goo.gl/MLJgqgznHRUxzzsq6" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+    </div>
+
+    <div class="day-title">DAY 1</div>
+    <div class="timeline">
+        <div class="event">
+            <span class="time">07:00</span>
+            <div class="location">辛亥捷運站</div>
+            <small>準備出發</small>
+        </div>
+        <div class="event">
+            <span class="time">08:00 - 09:49</span>
+            <div class="location">搭乘火車</div>
+            <small>往台中火車站</small>
+        </div>
+        <div class="event">
+            <span class="time">10:00</span>
+            <div class="location">審計新村</div>
+            <a href="https://maps.app.goo.gl/uni4CU5wNYw8hYUQA" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">11:30</span>
+            <div class="location">禾間糧倉 (台中美食)</div>
+            <a href="https://maps.app.goo.gl/mQ1oZEvrjSigwx368" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">14:00</span>
+            <div class="location">宮原眼科</div>
+            <a href="https://maps.app.goo.gl/Qd4tAhdRuXbuGmNXA" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">15:30</span>
+            <div class="location">高美濕地</div>
+            <small>（在宮原眼科集合/等候）</small>
+        </div>
+        <div class="event">
+            <span class="time">19:00</span>
+            <div class="location">逢甲夜市下車</div>
+            <small>（有時間的話先去 Check-in）</small>
+        </div>
+        <div class="event">
+            <span class="time">20:00</span>
+            <div class="location">屋馬中港店</div>
+            <a href="https://maps.app.goo.gl/ic2brLFkxFFPiMf37" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+    </div>
+
+    <div class="day-title">DAY 2</div>
+    <div class="timeline">
+        <div class="event">
+            <span class="time">10:00</span>
+            <div class="location">吃茶三千台灣概念店</div>
+            <a href="https://maps.app.goo.gl/dLtvuxKpVGzKQnzi8" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">11:30</span>
+            <div class="location">cafe crotchet 堁夏咖啡</div>
+            <small>台中最美窗景咖啡廳</small><br>
+            <a href="https://maps.app.goo.gl/2eHaNW4oxrCapdZu9" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">下午</span>
+            <div class="location">喫茶Sénm</div>
+            <a href="https://maps.app.goo.gl/AafbDMHYDyicpPuA7" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+        <div class="event">
+            <span class="time">17:30</span>
+            <div class="location">信兵衛手作丼飯壽司 大勇町二代目</div>
+            <a href="https://maps.app.goo.gl/EKoE1Yc6DFn192zr9" class="btn-map"><i class="fas fa-map-marker-alt"></i> 開啟地圖</a>
+        </div>
+    </div>
+
+    <div class="backup-list">
+        <strong>💡 備選清單</strong>
+        <ul>
+            <li>國家漫畫博物館</li>
+            <li>小旅市集（火車站周圍）</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>Have a nice trip! ✈️</p>
+</footer>
+
+</body>
+</html>
